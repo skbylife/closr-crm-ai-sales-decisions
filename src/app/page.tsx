@@ -172,52 +172,28 @@ const LANDING_COPY: Record<LandingLocale, {
   engineLink: string;
   toggleLabel: string;
   badge: string;
-  titleLines: [string, string, string];
-  subtitle: string;
-  description: string;
-  primaryCta: string;
-  deploymentCta: string;
-  finalEyebrow: string;
-  finalTitle: string;
-  finalDesc: string;
   privacy: string;
   security: string;
   terms: string;
 }> = {
   zh: {
     navLogin: "登录",
-    navCta: "立即体验",
+    navCta: "联系销售",
     roiLink: "ROI 计算",
     engineLink: "引擎",
     toggleLabel: "EN",
     badge: "B2B 销售谋局系统",
-    titleLines: ["读懂客户", "谋定而动", "赢下订单"],
-    subtitle: "Closr 帮你读懂客户没说出口的话，锁定关键决策人，踩准每一步推进节奏。",
-    description: "邮件、会议、IM、CRM 备注——所有跟客户的互动汇到一起，变成实时更新的局势判断：谁在推动、谁在犹豫、下一步该推进谁。复杂大单里，看得准才赢得下。",
-    primaryCta: "立即体验",
-    deploymentCta: "自部署指南",
-    finalEyebrow: "开始行动",
-    finalTitle: "CRM 负责记住过去，Closr 帮你赢下接下来最重要的单。",
-    finalDesc: "让团队真正围绕客户意图、组织关系与推进路径来行动，每一步都有据可依。",
     privacy: "隐私政策",
     security: "安全说明",
     terms: "服务条款",
   },
   en: {
     navLogin: "Log in",
-    navCta: "Start free",
+    navCta: "Contact sales",
     roiLink: "ROI calculator",
     engineLink: "Engine",
     toggleLabel: "ZH",
     badge: "Customer intelligence for complex B2B revenue teams",
-    titleLines: ["Know what buyers mean", "spot the risk early", "close with confidence"],
-    subtitle: "Closr turns scattered customer conversations into the account intelligence your team needs to protect momentum and close complex deals.",
-    description: "Bring emails, meetings, chats, and CRM notes into one living read of every account: real intent, stakeholder power, deal risk, and the actions most likely to move the opportunity forward.",
-    primaryCta: "Start free",
-    deploymentCta: "Deployment guide",
-    finalEyebrow: "Start now",
-    finalTitle: "Your CRM records the past. Closr helps your team win what comes next.",
-    finalDesc: "Align every account team around buyer intent, stakeholder coverage, deal evidence, and priority actions.",
     privacy: "Privacy",
     security: "Security",
     terms: "Terms",
@@ -810,12 +786,82 @@ function EnglishLandingSections() {
   );
 }
 
+const SITE_COPY = {
+  zh: {
+    title: "Closr｜面向复杂 B2B 销售的 AI CRM",
+    description: "使用 Closr 托管 SaaS，按 AGPL-3.0 自部署开源核心，或咨询企业本地部署。",
+    hero: "面向复杂 B2B 销售的 AI CRM",
+    summary: "Closr 汇集邮件、会议、即时消息和 CRM 备注，帮助销售团队读懂客户意图、识别商机风险，并决定下一步联系谁。",
+    demo: { label: "体验演示", href: "https://www.closr.ing/demo/horizon" },
+    heading: "选择使用方式",
+    options: [
+      {
+        title: "Closr SaaS",
+        description: "通过 Closr 托管服务直接使用。已有账号可登录，新团队可联系销售了解如何开通。",
+        links: [{ label: "登录 Closr SaaS", href: "https://www.closr.ing/login?lang=zh" }, { label: "咨询 SaaS 开通", href: "https://www.closr.ing/register?lang=zh" }],
+      },
+      {
+        title: "开源核心",
+        description: "Closr 核心采用 AGPL-3.0 许可证。你可以遵照许可条款，在自己的环境中运行。",
+        links: [{ label: "在 GitHub 查看源码", href: "https://github.com/skbylife/closr-crm-ai-sales-decisions" }, { label: "阅读 AGPL-3.0 许可证", href: "https://github.com/skbylife/closr-crm-ai-sales-decisions/blob/main/LICENSE" }, { label: "阅读自部署指南", href: "https://github.com/skbylife/closr-crm-ai-sales-decisions/blob/main/SELF_HOSTING.md" }],
+      },
+      {
+        title: "企业本地部署",
+        description: "在企业自有环境部署 Closr。联系销售讨论部署、支持和商业授权。",
+        links: [{ label: "咨询企业本地部署", href: "https://www.closr.ing/register?lang=zh" }],
+      },
+    ],
+    faqHeading: "许可与部署常见问题",
+    questions: [
+      { question: "开源核心采用什么许可证？", answer: "Closr 开源核心采用 AGPL-3.0。需要其他许可条款时，可联系销售咨询商业授权。" },
+      { question: "企业如何开始本地部署？", answer: "打开联系销售表单，在「补充说明」中填写本地部署需求。" },
+    ],
+  },
+  en: {
+    title: "Closr | AI CRM for complex B2B sales",
+    description: "Use Closr as hosted SaaS, self-host the AGPL-3.0 open-source core, or discuss enterprise on-premises deployment.",
+    hero: "AI CRM for complex B2B sales",
+    summary: "Closr brings emails, meetings, chats, and CRM notes together so your team can understand buyer intent, spot deal risk, and decide who to engage next.",
+    demo: { label: "View demo", href: "https://www.closr.ing/demo/horizon" },
+    heading: "Choose how to use Closr",
+    options: [
+      {
+        title: "Closr SaaS",
+        description: "Use Closr as a hosted service. Log in if you have an account or contact sales to discuss getting started.",
+        links: [{ label: "Log in to Closr SaaS", href: "https://www.closr.ing/login?lang=en" }, { label: "Contact sales about SaaS", href: "https://www.closr.ing/register?lang=en" }],
+      },
+      {
+        title: "Open-source core",
+        description: "The Closr core is licensed under AGPL-3.0. Run it in your own environment under the terms of the license.",
+        links: [{ label: "View source on GitHub", href: "https://github.com/skbylife/closr-crm-ai-sales-decisions" }, { label: "Read the AGPL-3.0 license", href: "https://github.com/skbylife/closr-crm-ai-sales-decisions/blob/main/LICENSE" }, { label: "Read the self-hosting guide", href: "https://github.com/skbylife/closr-crm-ai-sales-decisions/blob/main/SELF_HOSTING.md" }],
+      },
+      {
+        title: "Enterprise on-premises",
+        description: "Deploy Closr in your own enterprise environment. Contact sales to discuss deployment, support, and commercial licensing.",
+        links: [{ label: "Discuss enterprise on-premises deployment", href: "https://www.closr.ing/register?lang=en" }],
+      },
+    ],
+    faqHeading: "Licensing and deployment questions",
+    questions: [
+      { question: "Which license applies to the open-source core?", answer: "The Closr open-source core uses AGPL-3.0. For deployments that need different license terms, contact sales about commercial licensing." },
+      { question: "Where do I start with enterprise deployment?", answer: "Open the contact form and describe your on-premises requirements in the Notes field." },
+    ],
+  },
+};
+
+export async function generateMetadata({ searchParams }: { searchParams?: LandingSearchParams }) {
+  const locale = parseLandingLocale(searchParams ? await searchParams : undefined);
+  const { title, description } = SITE_COPY[locale];
+  return { title, description };
+}
+
 export default async function Home({ searchParams }: { searchParams?: LandingSearchParams }) {
   const locale = parseLandingLocale(searchParams ? await searchParams : undefined);
   const copy = LANDING_COPY[locale];
+  const site = SITE_COPY[locale];
   const alternateLocale = locale === "zh" ? "en" : "zh";
-  const loginHref = locale === "en" ? "/login?lang=en" : "/login";
-  const deploymentHref = "https://github.com/skbylife/closr-crm-ai-sales-decisions/blob/main/SELF_HOSTING.md";
+  const loginHref = `https://www.closr.ing/login?lang=${locale}`;
+  const salesHref = `https://www.closr.ing/register?lang=${locale}`;
   const panel = locale === "en" ? {
     console: "CLOSR // Account workspace",
     live: "Live",
@@ -917,7 +963,7 @@ export default async function Home({ searchParams }: { searchParams?: LandingSea
               {copy.navLogin}
             </Link>
             <Link
-              href={loginHref}
+              href={salesHref}
               className="glow-button rounded-lg bg-[#991b1b] px-5 py-2.5 text-sm font-semibold text-white shadow-sm shadow-red-950/30 transition-all hover:bg-[#b91c1c]"
             >
               {copy.navCta}
@@ -949,33 +995,18 @@ export default async function Home({ searchParams }: { searchParams?: LandingSea
               </div>
 
               <h1 className="closr-fade-up closr-delay-2 mt-8 text-4xl font-bold leading-[1.06] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
-                {copy.titleLines[0]}
-                <br />
-                {copy.titleLines[1]}
-                <br />
-                <span className="text-[#ef4444]">{copy.titleLines[2]}</span>
+                {site.hero}
               </h1>
 
               <p className="closr-fade-up closr-delay-3 mt-6 max-w-2xl text-lg font-medium leading-8 text-white/92">
-                {copy.subtitle}
+                {site.summary}
               </p>
-              <p className="closr-fade-up closr-delay-4 mt-3 max-w-2xl text-sm leading-7 text-white/92">
-                {copy.description}
-              </p>
-
               <div className="closr-fade-up closr-delay-5 mt-10 flex flex-wrap items-center gap-4">
                 <Link
-                  href={loginHref}
+                  href={site.demo.href}
                   className="glow-button inline-flex items-center gap-2 rounded-lg bg-[#991b1b] px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-red-950/30 transition-all hover:bg-[#b91c1c]"
                 >
-                  {copy.primaryCta}
-                </Link>
-                <Link
-                  href={deploymentHref}
-                  className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-7 py-3.5 text-sm font-semibold text-white/92 transition-all hover:bg-white/[0.06] hover:text-white"
-                >
-                  {copy.deploymentCta}
-                  <ArrowRight className="h-4 w-4 text-white/40" />
+                  {site.demo.label}
                 </Link>
               </div>
             </div>
@@ -1672,29 +1703,34 @@ export default async function Home({ searchParams }: { searchParams?: LandingSea
         )}
 
         <section className="bg-white px-6 pb-24 pt-8">
-          <div className="mx-auto max-w-4xl rounded-[28px] bg-[#050709] px-8 py-16 text-center text-white shadow-2xl shadow-black/20 sm:px-14">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#f87171]">{copy.finalEyebrow}</p>
-            <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
-              {copy.finalTitle}
-            </h2>
-            <p className="mx-auto mt-5 max-w-2xl text-base leading-8 text-white/92">
-              {copy.finalDesc}
-            </p>
-            <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-              <Link
-                href={loginHref}
-                className="glow-button inline-flex items-center gap-2 rounded-lg bg-[#991b1b] px-8 py-3.5 text-sm font-semibold text-white shadow-lg shadow-red-950/30 transition-all hover:bg-[#b91c1c]"
-              >
-                {copy.primaryCta}
-              </Link>
-              <Link
-                href={deploymentHref}
-                className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-8 py-3.5 text-sm font-semibold text-white/92 transition-all hover:bg-white/[0.06] hover:text-white"
-              >
-                {copy.deploymentCta}
-                <Target className="h-4 w-4 text-white/92" />
-              </Link>
+          <div className="mx-auto max-w-5xl rounded-[28px] bg-[#050709] px-8 py-16 text-white sm:px-14">
+            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">{site.heading}</h2>
+            <div className="mt-8 grid gap-8 md:grid-cols-3">
+              {site.options.map((option) => (
+                <div key={option.title}>
+                  <h3 className="text-xl font-semibold">{option.title}</h3>
+                  <p className="mt-3 leading-7 text-white/90">{option.description}</p>
+                  <ul className="mt-4 space-y-2">
+                    {option.links.map((link) => (
+                      <li key={link.label}>
+                        <Link href={link.href} className="font-semibold text-red-300 underline">
+                          {link.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
             </div>
+            <h2 className="mt-12 text-2xl font-bold">{site.faqHeading}</h2>
+            <dl className="mt-5 space-y-5">
+              {site.questions.map(({ question, answer }) => (
+                <div key={question}>
+                  <dt className="font-semibold">{question}</dt>
+                  <dd className="mt-2 leading-7 text-white/90">{answer}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </section>
       </main>
@@ -1706,13 +1742,13 @@ export default async function Home({ searchParams }: { searchParams?: LandingSea
             <span className="text-sm text-[#6b7280]">© 2026 BABEL. All rights reserved.</span>
           </div>
           <div className="flex items-center gap-4">
-            <Link href="/privacy" className="text-xs text-[#6b7280] hover:text-[#111827]">
+            <Link href={`https://www.closr.ing/privacy?lang=${locale}`} className="text-xs text-[#6b7280] hover:text-[#111827]">
               {copy.privacy}
             </Link>
-            <Link href="/security" className="text-xs text-[#6b7280] hover:text-[#111827]">
+            <Link href={`https://www.closr.ing/security?lang=${locale}`} className="text-xs text-[#6b7280] hover:text-[#111827]">
               {copy.security}
             </Link>
-            <Link href="/terms" className="text-xs text-[#6b7280] hover:text-[#111827]">
+            <Link href={`https://www.closr.ing/terms?lang=${locale}`} className="text-xs text-[#6b7280] hover:text-[#111827]">
               {copy.terms}
             </Link>
           </div>
