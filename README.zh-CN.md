@@ -8,7 +8,7 @@ Closr 是面向复杂 B2B 销售的自部署 AI CRM，将销售情报与商机�
 
 围绕一笔复杂交易，团队可以一起审视：**发生了什么变化、还缺什么证据、谁影响决策、下一步应该验证什么**，再将判断组织成有步骤、负责人和后续行动的谋局计划。
 
-本仓库按 **source-available（源码可用）许可**公开完整应用、BABEL 引擎、Prompt、策略实现和可读通用知识，取代此前功能有限的 Community 预览。
+本仓库是 Closr 的**开源核心**，采用 [AGPL-3.0](LICENSE) 许可。你可以按该许可自行部署，也可以订阅官网托管 SaaS，或联系销售获取企业本地部署的商业授权。
 
 ## 为什么做 Closr
 
@@ -107,8 +107,8 @@ AI 功能需要部署者自行配置模型供应商。默认 Compose 关闭 AI�
 
 ## 许可
 
-Copyright 2026 Zhaocheng Liu。[Closr Source-Available License](LICENSE) 允许个人使用、修改和公司内部自部署，包括内部商业用途。
+Copyright 2026 Zhaocheng Liu。本仓库的开源核心采用 [GNU AGPL-3.0](LICENSE) 许可，可在遵守许可条款的前提下自行部署。
 
-未经版权所有者另行授权，禁止出售软件或软件许可，以及第三方向他人提供收费托管、代管、SaaS、白标或订阅访问。保留免费再分发和第 3 条允许的独立安装、支持、咨询等服务边界，不会在未来自动转为无禁售限制的许可。
+[官网托管 SaaS](https://closr.ing) 按席位订阅，适用官网订阅条款。企业本地部署商业版含支持。如需本地部署商业版，或希望在 AGPL-3.0 条款之外使用本仓库代码，请通过官网联系销售获取商业授权。
 
-这是 **source-available（源码可用），不是 OSI 认可的开源许可**。所包含的自有 Engine／BABEL／Prompt／策略源码及通用知识受该许可覆盖；第三方材料保留各自许可证，见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。完整权利与限制以许可正文为准。
+本仓库所含自有 Engine／BABEL／Prompt／策略源码及通用知识适用 AGPL-3.0。第三方材料保留各自许可证，见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。完整权利与义务以许可正文为准。
